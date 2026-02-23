@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Loja de Roupas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<div id="menuCarrinho" class="carrinho-lateral">
+    <h2>Seu Carrinho</h2>
+    <ul id="listaCarrinho"></ul>
+    <button onclick="fecharCarrinho()">Fechar</button>
+</div>
+<body>
+
+    <header>
+        <h1>$👕 Loja Fashion 👗</h1>
+        <div id="carrinho" onclick="abrirCarrinho()">
+            🛒 Carrinho (<span id="contador">0</span>)
+        </div>
+    </header>
+
+    <main class="produtos">
+
+        <div class="produto">
+            <img src="imagens/camisa.jpg" alt="Camisa">
+            <h2>Camisa Estilosa</h2>
+            <p>R$ 79,90</p>
+            <button onclick="adicionar('Camisa Estilosa')">Adicionar ao Carrinho</button>
+        </div>
+
+        <div class="produto">
+            <img src="imagens/calca.jpg" alt="Calça">
+            <h2>Calça Jeans</h2>
+            <p>R$ 129,90</p>
+            <button onclick="adicionar('Calça Jeans')">Adicionar ao Carrinho</button>
+        </div>
+
+        <div class="produto">
+            <img src="imagens/jaqueta.jpg" alt="Jaqueta">
+            <h2>Jaqueta Premium</h2>
+            <p>R$ 199,90</p>
+            <button onclick="adicionar('Jaqueta Premium')">Adicionar ao Carrinho</button>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
